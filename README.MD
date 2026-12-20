@@ -45,7 +45,7 @@ This project demonstrates how Python applications can connect with MySQL databas
 ```text
 ecommerce-login-streamlit/
 │
-├── app.py              # Main Streamlit application
+├── login.py              # Main Streamlit application
 ├── requirements.txt    # Project dependencies
 ├── .gitignore          # Files excluded from Git
 └── README.md           # Project documentation
